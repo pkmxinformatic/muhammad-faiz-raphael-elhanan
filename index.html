@@ -126,41 +126,235 @@
     </div>
 
     <!-- ===== HEADER / HERO SECTION ===== -->
-    <header class="hero">
-        <!-- Bagian kiri header -->
-        <div class="hero-left">
-            <!-- Logo portfolio -->
-            <div class="logo">Mr. Great</div>
-            <div class="hero-content">
-                <!-- Social media links -->
-                <div class="social-vertical">
-                    <a href="#">ln</a> <!-- LinkedIn -->
-                    <a href="#">Fb</a> <!-- Facebook -->
-                    <a href="#">Ig</a> <!-- Instagram -->
-                </div>
-                <!-- Konten teks utama -->
-                <div class="text-wrapper">
-                    <h1>Mr. Great <br /><span>PHOTOGRAPHY</span></h1>
-                    <p>
-                        Menangkap momen terbaik dalam hidup Anda dengan sentuhan artistik
-                        dan profesional.
-                    </p>
-                    <!-- Tombol call-to-action -->
-                    <a href="#contact" class="btn"
-                        >GET IN TOUCH <i class="fas fa-arrow-right"></i
-                    ></a>
-                </div>
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Creative Portfolio</title>
+    <link rel="stylesheet" href="style2.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 60px;
+        }
+
+        header h1 {
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+        }
+
+        header nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        header nav a:hover {
+            color: #fff;
+        }
+
+        .hero {
+            padding: 60px;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 40px;
+        }
+
+        .hero-text h2 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            font-weight: 800;
+        }
+
+        .hero-text p {
+            margin-top: 20px;
+            max-width: 400px;
+            color: #999;
+            line-height: 1.6;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .portfolio {
+            padding: 60px;
+        }
+
+        .portfolio h3 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: #111;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h4 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .card-content p {
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        footer {
+            padding: 40px 60px;
+            border-top: 1px solid #222;
+            display: flex;
+            justify-content: space-between;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h2 {
+                font-size: 2.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MEDIA DIME</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Work</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>profesional<br>Partner for<br>Growth</h2>
+        <p>
+            Kami melayani setiap permintaan fotografi dengan kualitas terbaik
+        </p>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1520974735194-9b25f98a5c63" alt="Portfolio">
+    </div>
+</section>
+
+<section class="portfolio">
+    <h3>Masterpiece</h3>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" alt="">
+            <div class="card-content">
+                <h4>Apparel Branding</h4>
+                <p>Fashion & visual identity</p>
             </div>
         </div>
-        <!-- Bagian kanan header dengan gambar -->
-        <div class="hero-right">
-            <img
-                src="https://placehold.co/600x800/555/FFF?text=Model+Photo"
-                alt="Model"
-                class="hero-img"
-            />
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657" alt="">
+            <div class="card-content">
+                <h4>Automotive Project</h4>
+                <p>Product photography</p>
+            </div>
         </div>
-    </header>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="">
+            <div class="card-content">
+                <h4>Coffee Culture</h4>
+                <p>Brand storytelling</p>
+            </div>
+        </div>
+
+        <a href="studio.html" class="card-link">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36" alt="">
+        <div class="card-content">
+            <h4>Studio Setup</h4>
+            <p>Creative workspace</p>
+        </div>
+    </div>
+</a>
+
+</section>
+
+<section class="studio">
+    <div class="studio-wrapper">
+        <div class="studio-text">
+            <h3>Our Studio</h3>
+            <p>
+                Studio kami adalah ruang eksplorasi kreatif, tempat ide,
+                konsep, dan visual berkembang menjadi karya yang berdampak.
+                Setiap sudut dirancang untuk mendukung proses kreatif
+                tingkat tinggi.
+            </p>
+        </div>
+
+        <div class="studio-images">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36" alt="Studio 1">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511" alt="Studio 2">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" alt="Studio 3">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="Studio 4">
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 Media Dime</p>
+    <p>Reliable. World Class.</p>
+</footer>
+
+</body>
+</html>
+
 
     <!-- ===== ABOUT SECTION ===== -->
     <section class="about">
